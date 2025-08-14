@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sibusiso | Portfolio</title>
+
+  <!-- Embedded CSS -->
+  <style>
+    :root {
+      --bg-color: #f5f7fa;
+      --text-color: #333;
+      --header-bg: #4a90e2;
+      --footer-bg: #333;
+      --link-color: #0077b5;
+    }
+
+    body.dark {
+      --bg-color: #1e1e1e;
+      --text-color: #f5f5f5;
+      --header-bg: #2c3e50;
+      --footer-bg: #111;
+      --link-color: #4aa3df;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: var(--bg-color);
+      margin: 0;
+      padding: 0;
+      color: var(--text-color);
+      transition: all 0.3s ease;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 30px 50px;
+      background-color: var(--header-bg);
+      color: white;
+      flex-wrap: wrap;
+    }
+
+    .profile-pic {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      border: 3px solid white;
+      object-fit: cover;
+    }
+
+    .header-text {
+      flex: 1;
+      text-align: right;
+    }
+
+    .toggle-container {
+      text-align: center;
+      margin: 20px;
+    }
+
+    .toggle-btn {
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+      border: none;
+      background-color: #0077b5;
+      color: white;
+      border-radius: 5px;
+    }
+
+    section {
+      padding: 30px 20px;
+      max-width: 900px;
+      margin: auto;
+      opacity: 0;
+      transform: translateY(20px);
+      animation: fadeInUp 1s forwards;
+    }
+
+    section:nth-child(even) {
+      animation-delay: 0.5s;
+    }
+
+    section:nth-child(odd) {
+      animation-delay: 1s;
+    }
+
+    h2 {
+      margin-top: 40px;
+      color: var(--text-color);
+    }
+
+    ul {
+      list-style: square;
+      padding-left: 20px;
+    }
+
+    a {
+      color: var(--link-color);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: var(--footer-bg);
+      color: white;
+      margin-top: 40px;
+      animation: fadeIn 2s ease forwards;
+    }
+
+    @keyframes fadeInUp {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+      }
+      to {
+        opacity: 1;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <!-- Profile Picture -->
+    <img src="c:\Users\Fathar Ice\OneDrive\Pictures\justheice king\IMG_20240516_112602_3.jpg" alt="Sibusiso Profile" class="profile-pic" />
+
+    <!-- Name and Tagline -->
+    <div class="header-text">
+      <h1>Sibusiso 👋</h1>
+      <p>Driven | Creative | Always Growing</p>
+    </div>
+  </header>
+
+  <div class="toggle-container">
+    <button class="toggle-btn" onclick="toggleMode()">Toggle Light/Dark Mode</button>
+  </div>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>I am a dedicated and self-motivated software developer passionate about solving problems through code and innovation. I believe in continuous learning, staying adaptable, and building meaningful connections with people in all industries.</p>
+    <p>Whether it's technology, business, or fashion, I'm always willing to grow, share knowledge, and collaborate with others.</p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>C#</li>
+      <li>WindowsForm Application </li>
+      <li>Java</li>
+      <li>Web Development (HTML, CSS, JavaScript)</li>
+      <li>SQL(MS Access, MySQL)</li>
+      <li>Visual Studio, GitHub, Eclipse</li>
+    </ul>
+  </section>
+
+  <section id="courses">
+    <h2>Education</h2>
+    <ul>
+      <li>Systems Development Fundamentals</li>
+      <li>Web Technologies</li>
+      <li>Database Systems</li>
+      <li>Networking & Security</li>
+    </ul>
+  </section>
+
+  <section id="projects">
+    <h2>My Projects</h2>
+    <ul>
+      <li><strong>Hotel Management System</strong> – Built using C# Console App</li>
+      <li><strong>Department of Home Affairs System</strong> – Console app for managing citizen data</li>
+      <li><strong>Ping Pong Game</strong> – Built using C# WindowsForm application</li>
+      <li><strong>Car Dealership Webpage</strong>– Used Visual Studio Code (HTML,CSS)</li>
+       <li><strong>AIRYDEC_Clothing Webpage</strong>– Used Visual Studio Code (HTML,CSS)</li>
+    </ul>
+  </section>
+
+  <section id="brand">
+    <h2>My Clothing Brand – AIRYDEC 👕</h2>
+    <p>AIRYDEC is my creative clothing brand that blends bold design, cultural pride, and street fashion. It represents a movement of fresh style, confidence, and originality. Follow the journey on social media or reach out for collaborations!</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: <a href="siyabongasibuyi52@gmail.com">siyabongasibuyi52@gmail.com</a></p>
+    <p>Phone: <a href="https://wa.me/27670535880" target="_blank">+27 67 053 5880 (WhatsApp)</a></p>
+  </section>
+
+  <section id="links">
+    <h2>Find Me Online</h2>
+    <ul>
+      <li><a href="https://www.linkedin.com/in/yourprofile" target="_blank">LinkedIn</a></li>
+      <li><a href="https://github.com/yourgithub" target="_blank">GitHub</a></li>
+      <li><a href="https://www.instagram.com/airydec" target="_blank">Instagram (AIRYDEC)</a></li>
+      <li><a href="https://www.facebook.com/Justheice03" target="_blank">Facebook (AIRYDEC)</a></li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>© 2025 Sibusiso. Built with passion, code & creativity.</p>
+  </footer>
+
+  <!-- JavaScript for Light/Dark Mode -->
+  <script>
+    function toggleMode() {
+      document.body.classList.toggle("dark");
+    }
+  </script>
+</body>
+</html>
